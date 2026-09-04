@@ -3,24 +3,24 @@ title: Default Page
 weight: 80
 ---
 
-Default page (or Home page) is the first page customers access to select the type of gift card to send - electronic gift card or traditional physical gift card.
+The default page (or home page) is the first page customers visit to select the type of gift card to send: an electronic gift card or a traditional physical gift card.
 
-To create a menu item for this page, you select the menu where you want to create this menu item in the left menu. Click the `New` button on the toolbar to create a new menu item.
+To create a menu item for this page, select the menu where you want to create it in the left menu, then click the `New` button on the toolbar to create a new menu item.
 
-![](/images/default_01.jpg)
+![](/images/default_01.webp)
 
-Click `Select` button of `Menu Item Type` option to select menu item type.
+Click the `Select` button of the `Menu Item Type` option to choose a menu item type.
 
-![](/images/default_02.jpg)
+![](/images/default_02.webp)
 
-Select `Default` menu item type of CM Gift Card in the next popup.
+Select the `Default` menu item type of CM Gift Card in the popup.
 
-![](/images/menu_item_types.jpg)
+![](/images/menu_item_types.webp)
 
-Give your menu item a title and configure other options if you need then save the menu item.
+Give your menu item a title, configure the other options if you need to, and save the menu item.
 
-![](/images/default_03.jpg)
+![](/images/default_03.webp)
 
-Access the menu item you have just created in front-end, you can see the titles, the thumbnails, the descriptions and the button labels of physical gift card and electronic gift card that you have already configured in CM Gift Card's configuration.
+Open the menu item you have just created in the front end. You see the titles, thumbnails, descriptions, and button labels of the physical and electronic gift cards that you configured in CM Gift Card's configuration.
 
-![](/images/default_04.jpg)
+![](/images/default_04.webp)

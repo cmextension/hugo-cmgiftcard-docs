@@ -2,6 +2,6 @@
 title: Billing & Shipping
 weight: 50
 ---
-![](/images/configuration_08.jpg)
+![](/images/configuration_08.webp)
 
-In `Billing` and `Shipping` tab, you can configure to show/hide the fields for biling and shipping information in checkout page.
+In the `Billing` and `Shipping` tabs, you can choose which billing and shipping fields are shown on the checkout page.

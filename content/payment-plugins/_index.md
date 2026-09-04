@@ -2,16 +2,16 @@
 title: Payment Plugins
 weight: 60
 ---
-CM Gift Card support the following payment gateways, if you need other payment methods, please contact us.
+CM Gift Card supports the following payment gateways. If you need another payment method, please contact us.
 
-* Bank Transfer (Offline): Customers place orders but need to send money to site owner offline.
+* Bank Transfer (Offline): customers place their orders, then send the money to the site owner offline.
 * [PayPal](https://paypal.com).
 * [Stripe](https://stripe.com/).
 
-To enable and configure payment plugins, you go to `Plugins` page, filter the list by `cmgiftcard` type.
+To enable and configure the payment plugins, go to the `Plugins` page and filter the list by the `cmgiftcard` type.
 
-![](/images/payment_plugins_01.jpg)
+![](/images/payment_plugins_01.webp)
 
-PayPal and Stripe payment gateways require your credentials to use their services, so you need to configure these plugins and enter your credentials (eg. API key) together with configuring other options like currency, live mode or test mode.
+The PayPal and Stripe payment gateways require your credentials, so you need to configure these plugins and enter your credentials (such as an API key), along with the other options such as the currency and live or test mode.
 
-If you use Bank Transfer payment plugin, you can configure the message shown to clients after placing orders as well as enable sending emails to clients and site admins to notify about the orders. You can design the emails in [the Email Templates page](/email-templates)
+If you use the Bank Transfer payment plugin, you can configure the message shown to customers after they place an order, and enable emails that notify customers and site administrators about their orders. You can design these emails on [the Email Templates page](/email-templates).

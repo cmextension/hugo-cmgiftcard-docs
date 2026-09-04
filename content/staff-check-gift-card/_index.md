@@ -1,40 +1,40 @@
 ---
-title: Staff Check Gift Card
+title: Gift Card Checks For Staff
 weight: 120
 ---
 
-You may want to allow some people in your company (staff) to check for gift card information without giving them access to your Joomla!'s back-end.
+You may want to let some people in your company (your staff) check gift card information without giving them access to your Joomla! back end.
 
-To do this, you need to create Joomla! user accounts for your staff members, add these Joomla! users to the user group which you have selected for `Staff's User Group` option in CM Gift Card's configuration.
+To do this, create Joomla! user accounts for your staff members and add these users to the user group that you selected for the `Staff's User Group` option in CM Gift Card's configuration.
 
-![](/images/configuration_03.jpg)
+![](/images/configuration_03.webp)
 
 There are 2 menu item types that staff can use to manage gift cards: `Check Gift Cards` and `Staff Area`.
 
-![](/images/menu_item_types.jpg)
+![](/images/menu_item_types.webp)
 
 ## Check Gift Cards Menu Item Type
 
-`Check Gift Cards` menu item type is where staff can see the list of all the gift cards on the site. If you access the new menu item for `Check Gift Cards` as a regular user (the one who is not in Staff group), you will receive an error:
+The `Check Gift Cards` menu item type is where staff can see the list of all the gift cards on the site. If you open the menu item for `Check Gift Cards` as a regular user (one who is not in the staff group), you get an error:
 
-![](/images/staff_01.jpg)
+![](/images/staff_01.webp)
 
-Staff can search for gift cards by gift card code, customer's name and address, gift card type, order status and delivery status.
+Staff can search for gift cards by gift card code, customer name and address, gift card type, order status, and delivery status.
 
-![](/images/staff_02.jpg)
+![](/images/staff_02.webp)
 
-To view gift card detail, you need to create `Check Gift Card Detail (hidden menu item)` menu item type.
+To view the details of a gift card, you need to create a menu item of the `Check Gift Card Detail (hidden menu item)` type.
 
-Click on gift card code to view gift card's detail.
+Click on a gift card code to view the gift card's details.
 
-![](/images/staff_03.jpg)
+![](/images/staff_03.webp)
 
 ## Staff Area Menu Item Type
 
-`Staff Area` menu item type was introduced since CM Gift Card 2.2.0, the page provides a QR code scanner to help staff to find gift card and set it redemption status faster.
+The `Staff Area` menu item type was introduced in CM Gift Card 2.2.0. This page provides a QR code scanner that helps staff find a gift card and set its redemption status more quickly.
 
-When you access the QR code scanner, your web browser asks you permission to access your device's camera, you need to give your browser this permission.
+When you open the QR code scanner, your web browser asks for permission to use your device's camera. You need to grant this permission.
 
-A modal appears with the gift card's info after you scan the gift card code, you can set the redemption status by clicking the buttons `Redeem` and `Cancel Redemption`.
+After you scan a gift card code, a modal appears with the gift card's information, where you can set the redemption status by clicking the `Redeem` and `Cancel Redemption` buttons.
 
-![](/images/qr_code_scanner_02.jpg)
+![](/images/staff_04.webp)

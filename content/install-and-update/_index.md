@@ -3,4 +3,4 @@ title: Install & Update
 weight: 20
 ---
 
-Instruction for how to install and update CM Gift Card.
+Instructions for installing and updating CM Gift Card.

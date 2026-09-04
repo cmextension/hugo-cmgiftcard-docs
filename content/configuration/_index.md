@@ -2,25 +2,23 @@
 title: Configuration
 weight: 30
 ---
-After installing CM Gift Card, you can find it under `Components` menu item in the left menu.
+After installing CM Gift Card, you can find it under the `Components` menu item in the left menu.
 
-![](/images/configuration_01.jpg)
+CM Gift Card has 7 pages, which you can find in the navigation:
 
-CM Gift Card has 7 pages, you can find these pages in the navigation:
-
-* Dashboard
 * Gift Card Designs
 * Email Templates
 * Orders
 * Gift Cards
 * Predefined Gift Card Codes
+* Gift Card Scanner
 * Tools
 
-![](/images/configuration_02.jpg)
+![](/images/configuration_01.webp)
 
-To configure CM Gift Card, you access any pages of CM Gift Card and click the `Options` button on the top right of the page.
+To configure CM Gift Card, open any CM Gift Card page and click the `Options` button in the top right corner of the page.
 
-The configuration options are split into these following tabs:
+The configuration options are split into the following tabs:
 
 * General
 * Currency
@@ -33,4 +31,4 @@ The configuration options are split into these following tabs:
 * Checkout
 * Permissions
 
-![](/images/configuration_03.jpg)
+![](/images/configuration_02.webp)

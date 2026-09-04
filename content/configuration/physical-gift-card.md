@@ -1,20 +1,25 @@
 ---
-title: Physical Gift Card 
+title: Physical Gift Card
 weight: 30
 ---
-![](/images/configuration_06.jpg)
+![](/images/configuration_06.webp)
 
-The following information are shown on the page where your customers choose between physical gift card and electronic gift card.
+The following information is shown on the page where your customers choose between a physical gift card and an electronic gift card.
 
-* **Title**: Enter the title which is used for physical gift card.
-* **Thumbnail**: Select an image as a sample for physical gift card.
-* **Description**: Introduction about your gift card.
-* **Button's Label**: The label of the button which customer clicks to select and by physical gift card.
+* **Title**: Enter the title used for the physical gift card.
+* **Thumbnail**: Select an image to use as a sample of the physical gift card.
+* **Description**: An introduction to your gift card.
+* **Button's Label**: The label of the button that the customer clicks to select and buy a physical gift card.
 
-The following information are used and shown on the next page after physical gift card is selected to purchase.
+The following information is used and shown on the next page, after a physical gift card is selected for purchase.
 
-* **Amount**: You can allow customer to enter a custom amount, or choose between a custom amount and your predefined amounts, or force customer to choose one of your predefined amounts.
-* **Fixed Amounts**: Enter your predefined amounts, they are separated by a semicolon, for example: 10;20;30;40.
-* **Descriptions For Fixed Amounts (separated by ;)**: Amount's description is shown next to the amount. If you want to show descriptions, you enter the descriptions for the amounts you set in Fixed Amounts field in the same order, speparated by semi-colon. If you have amounts: `25.00;50.00;100.0`, you can set the descriptions like this: `Description for 25.00;Description for 50.00;Description for 100.00`.
-* **Min Amount**: The minimum amount which you allow to purchase.
-* **Max Amount**: The maximum amount which you allow to purchase.
+* **Amount**: You can let the customer enter a custom amount, choose between a custom amount and your predefined amounts, or require the customer to choose one of your predefined amounts.
+* **Fixed Amounts**: The amounts your customers can choose from. This field is shown only when **Amount** lets customers choose a predefined amount. Click the **+** button to add a row, then fill in:
+    * **Amount**: The amount, for example `25.00`. A row with no amount, or with an amount that is not a number, is ignored.
+    * **Description**: A short text shown under the amount, for example "Most popular". You can leave it empty.
+
+    Drag a row by its handle to change the order in which the amounts are shown. Click the bin button to remove a row.
+
+    If you are updating from CM Gift Card 3, your amounts and their descriptions were two lists separated by semicolons. They are turned into rows for you when you update, keeping their descriptions and their order, so you do not need to enter them again.
+* **Min Amount**: The minimum amount you allow customers to purchase.
+* **Max Amount**: The maximum amount you allow customers to purchase.

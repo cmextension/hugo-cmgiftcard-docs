@@ -3,4 +3,4 @@ title: Overview
 weight: 10
 ---
 
-What you need to install CM Gift Card. What features CM Gift Card provides.
+What you need in order to install CM Gift Card, and what features CM Gift Card provides.

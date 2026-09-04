@@ -3,31 +3,30 @@ title: Install mPDF Library
 weight: 3
 ---
 
+If you want to send PDF invoices to your customers, you need to install the mPDF library. This library generates the PDF gift card from its HTML version.
 
-If you want to send PDF invoice to your customers, you need to install mPDF library, this library helps you generate PDF gift card from its HTML version.
+You can download the mPDF Joomla! library at https://cmext.vn/download/mpdf-joomla-library or https://github.com/cmextension/mpdf/releases.
 
-You can download mPDF Joomla! library at https://cmext.vn/download/mpdf-joomla-library or https://github.com/cmextension/mpdf/releases.
+The mPDF library package is about 45 MB. If your server allows uploads larger than 45 MB, you can install this package with the Joomla! extension installer, just like any other Joomla! extension. However, if you can't install it by uploading the package in the `Upload Package File` tab, you can use the `Install from Folder` tab instead. The following instructions are for installing from a folder.
 
-The package of mPDF library is about 45MB, if your server allows to upload more than 45MB you can install this package by using Joomla! extension installer just like installing any other Joomla! extensions. However if you can't install by uploading the package in `Upload Package File` tab, you can use `Install from Folder` tab. The following instruction is for installing via `Install from Tab` tab.
+Log in to your hosting control panel, open the file manager, and go to the `tmp` folder in your Joomla! root folder. The screenshots below show the cPanel file manager, which is popular and used by many hosting providers.
 
-You log into your hosting's control panel, access file manager tool, go the `tmp` folder in your Joomla! root folder, the below screenshots are the file manager of CPanel which is popular and is used by many hosting providers.
+![](/images/mpdf_tmp.webp)
 
-![](/images/mpdf_tmp.jpg)
+Upload the mPDF package into this `tmp` folder. In the screenshot below, the package is named `mpdf.zip`.
 
-You upload the mPDF package into this `tmp` folder. In the below screenshots, the package is named `mpdf.zip`.
+![](/images/mpdf_uploaded.webp)
 
-![](/images/mpdf_uploaded.jpg)
+You can use any ZIP extraction tool available in the file manager to extract the file. In cPanel, select the file and click the `Extract` button on the toolbar. The result is an `mpdf` folder.
 
-You can use any ZIP extracting tool available in the file manager to extract the filer. In CPanel, you select the file and click `Extract` button on the toolbar. The result is `mpdf` folder.
+![](/images/mpdf_extracted.webp)
 
-![](/images/mpdf_extracted.jpg)
+In Joomla!'s Extension Manager, switch to the `Install from Folder` tab and enter the path to the `mpdf` folder. If your `tmp` folder is `/home/username/tmp`, then the path to the `mpdf` folder is `/home/username/tmp/mpdf`.
 
-In Joomla!'s Extension Manager, you switch to `Install from Folder` tab and enter the path the `mpdf` folder. If your `tmp` folder is `/home/username/tmp` then the path to `mpdf` folder should be `/home/username/tmp/mpdf`.
+![](/images/mpdf_install.webp)
 
-![](/images/mpdf_install.jpg)
+Click the `Check and Install` button to install the library. You see a success message on the next page.
 
-Click `Check and Install` button the library will be installed, you will get the successful message in the next page.
+![](/images/mpdf_success.webp)
 
-![](/images/mpdf_success.jpg)
-
-Now mPDF library is installed, you can delete `mpdf.zip` file and `mpdf` folder in your `tmp` folder.
+The mPDF library is now installed, and you can delete the `mpdf.zip` file and the `mpdf` folder from your `tmp` folder.

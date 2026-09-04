@@ -3,14 +3,14 @@ title: Install CM Gift Card
 weight: 1
 ---
 
-Log into your Joomla! back-end, click `System` in the left menu, click `Extensions` in `Install` card.
+Log in to your Joomla! back end, click `System` in the left menu, then click `Extensions` in the `Install` card.
 
-![](/images/installation_01.jpg)
+![](/images/installation_01.webp)
 
-In `Upload Package File` tab, you drag and drop the package of CM Gift Card that you downloaded from our website or click `Or browse for file` button and select it from your computer.
+In the `Upload Package File` tab, drag and drop the CM Gift Card package that you downloaded from our website, or click the `Or browse for file` button and select it from your computer.
 
-![](/images/installation_02.jpg)
+![](/images/installation_02.webp)
 
-If the installation is successful, you see the message "Installation of the package was successful". Now the component CM Gift Card, its payment method plugins are installed on your site.
+If the installation is successful, you see the message "Installation of the package was successful". The CM Gift Card component and its payment method plugins are now installed on your site.
 
-![](/images/installation_03.jpg)
+![](/images/installation_03.webp)

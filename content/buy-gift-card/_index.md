@@ -2,30 +2,30 @@
 title: Buy Gift Card
 weight: 90
 ---
-After selecting gift card type on `Default` page, you are taken to the next page to select the design of gift card, enter amount and recipient's info, this page's menu item type is called `Gift Card Form`.
+After selecting a gift card type on the `Default` page, the customer is taken to the next page to choose the gift card design and enter the amount and the recipient's information. The menu item type of this page is called `Gift Card Form`.
 
-In Joomla!'s back-end, you go the menu where you want to create the menu item for `Gift Card Form` menu item type, create a new menu item and select `Gift Card Form` in `Menu Item Type` option and select the gift card type of this menu item in `Gift Card Type` option.
+In the Joomla! back end, go to the menu where you want to create the menu item for the `Gift Card Form` menu item type, create a new menu item, select `Gift Card Form` in the `Menu Item Type` option, and select the gift card type for this menu item in the `Gift Card Type` option.
 
-![](/images/buy_01.jpg)
+![](/images/buy_01.webp)
 
-If you sell both physical and electronic gift card, you need to create 2 menu items for this menu item type. If you only sell one type of gift card, you only need to create 1 menu item for the gift card type you sell. If you don't want to show this menu item in your site's menus, you can create it in a hidden menu (a menu which is not assigned to any Joomla! menu module).
+If you sell both physical and electronic gift cards, you need to create two menu items for this menu item type. If you sell only one type of gift card, you only need one menu item, for the type you sell. If you don't want to show this menu item in your site's menus, you can create it in a hidden menu (a menu that is not assigned to any Joomla! menu module).
 
-In gift card form, you can select the gift card designs which you have created for the selected gift card type.
+In the gift card form, the customer can select from the gift card designs you have created for the selected gift card type.
 
-![](/images/buy_02.jpg)
+![](/images/buy_02.webp)
 
-Depending on how you have configured the amounts, you can see the predefined amounts and/or custom amount field.
+Depending on how you have configured the amounts, the predefined amounts and/or the custom amount field are shown.
 
-With `Your Name` field, you can choose a different name to show in your gift card instead of showing your real name.
+With the `Your Name` field, the customer can show a different name on the gift card instead of their real name.
 
-If gift card is physical gift card, you are asked to provide recipient's address. If the card is electronic, you need to enter recipient's email address.
+For a physical gift card, the customer is asked for the recipient's address. For an electronic gift card, the customer enters the recipient's email address.
 
-After providing the required information, you click `Add To Shopping Cart` to add the card to shopping cart. You need to create a menu item for `Shopping Cart` page, and a menu item for `Checkout` page which should be a hidden menu item.
+After providing the required information, the customer clicks `Add To Shopping Cart` to add the card to the shopping cart. You need to create a menu item for the `Shopping Cart` page, and a menu item for the `Checkout` page, which should be a hidden menu item.
 
-![](/images/buy_03.jpg)
+![](/images/buy_03.webp)
 
-In shopping cart, you can see the list of gift cards in the cart. You can edit or delete the cards.
+The shopping cart shows the list of gift cards in the cart, where the customer can edit or delete them.
 
-To checkout, you need to provide billing information, select a payment method and agree with the site's Terms of Service.
+To check out, the customer provides billing information, selects a payment method, and agrees to the site's Terms of Service.
 
-After clicking `Checkout` button, you are taken to the selected payment gateway's website to complete your payment.
+After clicking the `Checkout` button, the customer is taken to the selected payment gateway's website to complete the payment.
