@@ -25,3 +25,4 @@ weight: 2
 * Bank Transfer (Offline): customers place their orders, then send the money to the site owner offline.
 * [PayPal](https://paypal.com).
 * [Stripe](https://stripe.com/).
+* [Authorize.Net](https://www.authorize.net/).
