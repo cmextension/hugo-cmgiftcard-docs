@@ -63,7 +63,7 @@ A webhook is a message which Authorize.Net sends to your site after a payment. *
 3. Copy the **Endpoint URL**. It looks like this:
 
    ```
-   https://www.example.com/plugins/cmgiftcard/authorizenet/callback.php
+   https://www.example.com/plugins/cmgiftcard/authorizenet/callback/index.php
    ```
 
 4. In Authorize.Net, go to `Account` > `Settings` > `Webhooks` and add an endpoint with this URL.
@@ -72,7 +72,7 @@ A webhook is a message which Authorize.Net sends to your site after a payment. *
    * `net.authorize.payment.fraud.approved`
 6. Set the status to `Active` and save.
 
-If you use a security extension or a firewall, allow access to the file `/plugins/cmgiftcard/authorizenet/callback.php`.
+If you use a security extension or a firewall, allow access to the file `/plugins/cmgiftcard/authorizenet/callback/index.php`.
 
 ### Step 4: Test a payment
 
